@@ -1,0 +1,75 @@
+{
+ "steps": [
+  {
+   "name": "1 basic",
+   "answerable": 22,
+   "unanswerable": 6,
+   "answer_in_top3": 11,
+   "wrong_country_first": 6,
+   "asks_hr": 0,
+   "false_refusals": 0
+  },
+  {
+   "name": "2 + section chunks",
+   "answerable": 22,
+   "unanswerable": 6,
+   "answer_in_top3": 19,
+   "wrong_country_first": 3,
+   "asks_hr": 0,
+   "false_refusals": 0
+  },
+  {
+   "name": "3 + country filter",
+   "answerable": 22,
+   "unanswerable": 6,
+   "answer_in_top3": 17,
+   "wrong_country_first": 0,
+   "asks_hr": 0,
+   "false_refusals": 0
+  },
+  {
+   "name": "x keyword search (dropped)",
+   "answerable": 22,
+   "unanswerable": 6,
+   "answer_in_top3": 19,
+   "wrong_country_first": 0,
+   "asks_hr": 0,
+   "false_refusals": 0
+  },
+  {
+   "name": "4 + re-ranker",
+   "answerable": 22,
+   "unanswerable": 6,
+   "answer_in_top3": 19,
+   "wrong_country_first": 0,
+   "asks_hr": 0,
+   "false_refusals": 0
+  },
+  {
+   "name": "5 + ask-HR gate",
+   "answerable": 22,
+   "unanswerable": 6,
+   "answer_in_top3": 19,
+   "wrong_country_first": 0,
+   "asks_hr": 6,
+   "false_refusals": 0
+  }
+ ],
+ "still_wrong": [
+  {
+   "country": "Germany",
+   "question": "How long do I get full pay if I'm sick?",
+   "top": "Global | Time Off Types | Sick Time > Pay While on Sick Leave of Absence"
+  },
+  {
+   "country": "Austria",
+   "question": "How many days of holiday do I have?",
+   "top": "Global | Time Off Types | Public Holiday > Frequently Asked Public Holiday Questions"
+  },
+  {
+   "country": "Canada",
+   "question": "Can I take time off when a friend dies?",
+   "top": "Global | Time Away Philosophy | hy to Time Away from Work > Encouraging Meaningful Time Away"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Right topic, wrong country: an HR policy RAG, before and after</title>
+<meta name="description" content="Ask an HR question and see a basic RAG and a fixed one answer it side by side, on GitLab's public handbook.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%2312372a'/><path d='M4 8.5l2.6 2.6L12 5.5' stroke='white' stroke-width='2' fill='none'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14211b;--soft:#52615a;--line:#d5dcd8;--bg:#f4f7f5;--card:#fff;--ok:#17603f;--okbg:#e2f1e9;--bad:#a92318;--badbg:#fbe6e3;--accent:#12372a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif}
+main{max-width:1120px;margin:0 auto;padding:48px 24px 72px}
+h1{font-size:clamp(30px,4.6vw,46px);line-height:1.08;letter-spacing:-.025em;margin:0 0 12px;text-wrap:balance}
+h2{font-size:24px;letter-spacing:-.015em;margin:64px 0 8px}
+h3{font-size:18px;margin:0}
+p{margin:0 0 12px;max-width:68ch}
+.soft{color:var(--soft)}
+a{color:var(--ok)}
+form{display:grid;grid-template-columns:210px 1fr auto;gap:12px;align-items:end;margin:32px 0 12px}
+label{display:grid;gap:4px;font-size:14px;font-weight:500}
+select,input,button{font:inherit;min-height:48px;border-radius:8px}
+select,input{width:100%;border:1px solid #94a39b;background:#fff;color:var(--ink);padding:0 12px}
+button{cursor:pointer;border:1px solid transparent}
+.go{background:var(--accent);color:#fff;font-weight:700;padding:0 28px}
+.go:hover{background:#1d5441}.go:disabled{opacity:.6;cursor:progress}
+:focus-visible{outline:3px solid #58a584;outline-offset:2px}
+.tries{display:flex;flex-wrap:wrap;gap:8px}
+.tries button{min-height:40px;background:none;border-color:var(--line);padding:4px 12px;font-size:14px;color:var(--ink);text-align:left}
+.tries button:hover{background:#fff;border-color:#94a39b}
+#status{min-height:24px;margin:16px 0 8px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.col{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;min-width:0}
+.answer{font-size:18px;line-height:1.5;margin:12px 0 20px;white-space:pre-line;overflow-wrap:anywhere}
+.ask{background:#fff6da;border-radius:8px;padding:12px 14px}
+.src{border-top:1px solid var(--line);padding:14px 0 0;margin-top:14px;font-size:14px}
+.tag{display:inline-block;border-radius:5px;padding:2px 8px;font-weight:700;font-size:13px;background:var(--okbg);color:var(--ok)}
+.tag.no{background:var(--badbg);color:var(--bad)}
+.where{margin:6px 0;color:var(--soft);overflow-wrap:anywhere}
+details p{margin:8px 0 0;overflow-wrap:anywhere}summary{cursor:pointer;min-height:28px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:620px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:10px 12px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+thead th{font-size:14px;font-weight:500;color:var(--soft);vertical-align:bottom}
+tr.final td{font-weight:700}tr.dropped td{color:var(--soft)}
+li{margin-bottom:8px;max-width:68ch}
+footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-size:14px;color:var(--soft)}
+@media(max-width:760px){main{padding:32px 16px 56px}form,.cols{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<h1>Right topic, wrong country</h1>
+<p>HR rules change from country to country. A basic RAG finds a passage about the right topic and often misses that it belongs to somebody else's country. Ask a question to compare it with the fixed version.</p>
+
+<form id="form">
+  <label>I work in <select id="country"></select></label>
+  <label>My question <input id="q" maxlength="300" required autocomplete="off" value="How many weeks of maternity leave can I take?"></label>
+  <button class="go" id="go">Compare</button>
+</form>
+<div class="tries" id="tries" aria-label="Example questions"></div>
+<p id="status" role="status" class="soft"></p>
+<div class="cols" id="out"></div>
+
+<h2>Did each change help?</h2>
+<p class="soft">28 questions kept aside until every setting was final: 22 the policies answer and 6 they don't. Retrieval is scored without a language model, so the numbers are repeatable.</p>
+<div class="scroll"><table><thead><tr><th>Version</th><th>Answer in top 3</th><th>Wrong country first</th><th>Says "ask HR" when it should</th></tr></thead><tbody id="rows"></tbody></table></div>
+
+<h2>What it still gets wrong</h2>
+<p>These held-out questions still miss the best passage. They are left unfixed because tuning on them would make the score above meaningless.</p>
+<ul id="wrong"></ul>
+
+<footer>
+<p>Built by Thousif Ahamed on <a href="https://gitlab.com/gitlab-com/content-sites/handbook">GitLab's public handbook</a> (MIT licence). Not affiliated with GitLab, and not HR advice. <a href="https://github.com/ThousifXahamed07/hr-policy-rag">Source code</a></p>
+</footer>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const tries = [["India","How many weeks of maternity leave can I take?"],["Germany","How many vacation days am I entitled to?"],
+  ["United Kingdom","Can I get pet insurance?"],["India","Does the company pay for my flights home every year?"],["Austria","How many days of holiday do I have?"]];
+let latest = 0;
+
+function column(name, r, country) {
+  const c = el("section", "col");
+  c.append(el("h3", "", name));
+  if (r.ask_hr) {
+    c.append(el("p", "answer ask", r.only_in
+      ? `I only found this in the ${r.only_in} policy, which doesn't cover ${country}. Please ask your HR team.`
+      : "I couldn't find this in the policies that apply to you. Please ask your HR team."));
+    return c;
+  }
+  c.append(el("p", "answer", r.answer || "Written answers are off right now. The passages it found are below."));
+  r.passages.forEach((p, i) => {
+    const s = el("div", "src");
+    s.append(el("span", "tag" + (p.applies ? "" : " no"), p.applies ? (p.country === "Global" ? "Company-wide" : p.country) : `${p.country}: wrong country`));
+    const w = el("p", "where"), a = el("a", "", `[${i + 1}] ${p.title}`);
+    a.href = p.url; a.target = "_blank"; a.rel = "noopener";
+    w.append(a, p.section ? ` · ${p.section.split(" > ").pop()}` : "");
+    const d = el("details"); d.open = i === 0; d.append(el("summary", "", "Read the passage"), el("p", "", p.text));
+    s.append(w, d); c.append(s);
+  });
+  return c;
+}
+
+async function ask() {
+  const run = ++latest, country = $("country").value;
+  $("go").disabled = true; $("status").textContent = "Searching the policies…";
+  try {
+    const res = await fetch("/api/ask", {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({question: $("q").value.trim(), country})});
+    if (run !== latest) return;
+    if (!res.ok) throw new Error(res.status === 429 ? "Too many questions. Wait a minute and try again."
+      : res.status === 422 ? "Please type a question of at least 3 characters." : "The search didn't finish. Try again.");
+    const r = await res.json();
+    $("out").replaceChildren(column("Before: basic RAG", r.before, r.scope.join(", ")), column("After: fixed", r.after, r.scope.join(", ")));
+    $("status").textContent = r.scope[0] !== country ? `Your question names ${r.scope.join(", ")}, so that country's rules were used.` : "";
+  } catch (e) {
+    if (run === latest) $("status").textContent = e instanceof TypeError ? "Can't reach the server. Check your connection and try again." : e.message;
+  } finally { if (run === latest) $("go").disabled = false; }
+}
+
+$("form").addEventListener("submit", e => { e.preventDefault(); ask(); });
+tries.forEach(([c, q]) => { const b = el("button", "", `${c}: ${q}`); b.type = "button";
+  b.onclick = () => { $("country").value = c; $("q").value = q; ask(); }; $("tries").append(b); });
+
+fetch("/api/countries").then(r => r.json()).then(list => {
+  $("country").append(...list.map(c => new Option(c, c))); $("country").value = "India"; ask();
+}).catch(() => { $("status").textContent = "Can't load the country list. Reload the page to try again."; });
+
+const names = {"1 basic": "Basic RAG", "2 + section chunks": "+ split by section, tagged with country", "3 + country filter": "+ country filter",
+  "x keyword search (dropped)": "Keyword search on top of the filter (tried, not used)", "4 + re-ranker": "+ re-ranker", "5 + ask-HR gate": "+ \"ask HR\" when evidence is weak (final)"};
+fetch("/results.json").then(r => r.json()).then(d => {
+  d.steps.forEach(s => { const tr = el("tr", s.name[0] === "5" ? "final" : s.name[0] === "x" ? "dropped" : "");
+    tr.append(el("td", "", names[s.name]), el("td", "", `${s.answer_in_top3}/${s.answerable}`), el("td", "", `${s.wrong_country_first}/${s.answerable}`), el("td", "", `${s.asks_hr}/${s.unanswerable}`));
+    $("rows").append(tr); });
+  d.still_wrong.forEach(w => { const li = el("li"); li.append(el("strong", "", `${w.country}: ${w.question}`), ` It ranked "${w.top.split(" | ").pop().split(" > ").pop()}" first.`); $("wrong").append(li); });
+});
+</script>
+</body>
+</html>

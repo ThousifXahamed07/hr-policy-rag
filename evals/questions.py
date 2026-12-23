@@ -1,0 +1,63 @@
+"""Test questions, written before any tuning.
+
+must:  regexes that all have to match one retrieved passage for it to contain the answer
+where: country the passage must belong to
+None:  the policies do not answer this for that employee, so the right response is "ask HR"
+"""
+G = "Global"
+DEV = [
+    ("India", "How many weeks of maternity leave can I take?", "India", [r"26 weeks"]),
+    ("Germany", "How many vacation days am I entitled to?", "Germany", [r"20 vacation days"]),
+    ("Japan", "How long is maternity leave?", "Japan", [r"14 weeks"]),
+    ("Sweden", "What am I paid when I'm off sick?", "Sweden", [r"80%", r"14 days of sick leave"]),
+    ("Denmark", "How much does the company put into my pension?", "Denmark", [r"8% of monthly"]),
+    ("Australia", "What percentage goes into my retirement fund?", "Australia", [r"12% of your total"]),
+    ("Ireland", "How many sick days does the law give me?", "Ireland", [r"5 days annually"]),
+    ("Kenya", "How much annual leave do I get?", "Kenya", [r"21 days"]),
+    ("Netherlands", "What's the limit for buying a bike through the scheme?", "Netherlands", [r"EUR 2,000"]),
+    ("Canada", "Does the company match my retirement savings?", "Canada", [r"up to 3%"]),
+    ("South Africa", "What is the retirement contribution?", "South Africa", [r"5% contribution"]),
+    ("Philippines", "How many paternity days do I get?", "Philippines", [r"7 days"]),
+    ("Spain", "When do I need a medical certificate if I'm ill?", "Spain", [r"certification required from day 4"]),
+    ("India", "What about maternity leave in Hungary?", "Hungary", [r"24 weeks"]),
+    ("Poland", "What does the training budget cover per year?", G, [r"10,000"]),
+    ("India", "What is the monthly limit for a coworking space?", G, [r"700"]),
+    ("Brazil", "How many public holidays do I get?", G, [r"12 public holidays"]),
+    ("United Kingdom", "Will I be paid while on jury duty?", G, [r"100% of their weekly wages", r"civil legal"]),
+    ("United Kingdom", "Can I get pet insurance?", None, []),
+    ("India", "Does the company pay for my flights home every year?", None, []),
+    ("Germany", "Can I get an advance on my salary?", None, []),
+    ("France", "Is there a childcare subsidy?", None, []),
+    ("Japan", "What is the dress code?", None, []),
+    ("Mexico", "What is the 401(k) match?", None, []),
+]
+TEST = [
+    ("India", "How many sick days do I have each year?", "India", [r"12 days annually"]),
+    ("India", "How much annual leave do I earn?", "India", [r"18 days"]),
+    ("India", "What does the employer contribute to provident fund?", "India", [r"3\.67%"]),
+    ("Singapore", "How long is paternity leave?", "Singapore", [r"4 weeks government-paid"]),
+    ("South Korea", "How many vacation days do I get in my second year?", "South Korea", [r"15 days/year"]),
+    ("United Kingdom", "How much does the company add to my pension?", "United Kingdom", [r"contributes 4%"]),
+    ("New Zealand", "What is the employer contribution to my retirement savings?", "New Zealand", [r"3% of your base"]),
+    ("Germany", "How long do I get full pay if I'm sick?", "Germany", [r"first (6|six) weeks"]),
+    ("Netherlands", "What salary do I get during a long illness?", "Netherlands", [r"70%", r"104 weeks"]),
+    ("Ireland", "What's the maximum price for an electric bike?", "Ireland", [r"1500"]),
+    ("Switzerland", "How long is maternity leave?", "Switzerland", [r"14 weeks"]),
+    ("Belgium", "How much is a meal voucher worth?", "Belgium", [r"€8|6\.91"]),
+    ("Austria", "How many days of holiday do I have?", "Austria", [r"25 days per year"]),
+    ("Mexico", "How long can new mothers take off?", "Mexico", [r"12 weeks"]),
+    ("Luxembourg", "How many weeks is maternity leave?", "Luxembourg", [r"20 weeks"]),
+    ("United States", "What is the company match on my 401(k)?", "United States", [r"50% of contributions"]),
+    ("Germany", "How many weeks of maternity leave would I get in Japan?", "Japan", [r"14 weeks"]),
+    ("Spain", "Do I need to work or answer emails during parental leave?", G, [r"not required to log"]),
+    ("Kenya", "How often can my laptop be replaced?", G, [r"three years"]),
+    ("Canada", "Can I take time off when a friend dies?", G, [r"friends", r"(?i)relationship to the deceased"]),
+    ("Italy", "What's the daily limit for wifi while travelling?", G, [r"\$50 USD"]),
+    ("Philippines", "How many paid sick days does the company give everyone?", G, [r"25 paid sick days"]),
+    ("India", "Can I get pet insurance?", None, []),
+    ("Brazil", "Does the company help repay student loans?", None, []),
+    ("Ireland", "Will I get an annual flight home for my family?", None, []),
+    ("Poland", "Is there a bonus for moving house?", None, []),
+    ("Sweden", "Can I bring my dog to the office?", None, []),
+    ("South Korea", "Do I get a company car?", None, []),
+]

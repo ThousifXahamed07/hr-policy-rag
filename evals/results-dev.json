@@ -1,0 +1,1514 @@
+{
+ "1 basic": {
+  "summary": {
+   "answerable": 18,
+   "unanswerable": 6,
+   "answer_in_top3": 9,
+   "wrong_country_first": 9,
+   "asks_hr": 0,
+   "false_refusals": 0
+  },
+  "rows": [
+   {
+    "country": "India",
+    "question": "How many weeks of maternity leave can I take?",
+    "answerable": true,
+    "refused": false,
+    "found": false,
+    "wrong_country": true,
+    "top": "Denmark | Global Expansion | ",
+    "confidence": null
+   },
+   {
+    "country": "Germany",
+    "question": "How many vacation days am I entitled to?",
+    "answerable": true,
+    "refused": false,
+    "found": false,
+    "wrong_country": true,
+    "top": "Sweden | Remote.com | ",
+    "confidence": null
+   },
+   {
+    "country": "Japan",
+    "question": "How long is maternity leave?",
+    "answerable": true,
+    "refused": false,
+    "found": false,
+    "wrong_country": true,
+    "top": "Israel | GitLab Israel Ltd. information & benefits | ",
+    "confidence": null
+   },
+   {
+    "country": "Sweden",
+    "question": "What am I paid when I'm off sick?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Sweden | Remote.com | ",
+    "confidence": null
+   },
+   {
+    "country": "Denmark",
+    "question": "How much does the company put into my pension?",
+    "answerable": true,
+    "refused": false,
+    "found": false,
+    "wrong_country": true,
+    "top": "United Kingdom | GitLab LTD (UK) Benefits | ",
+    "confidence": null
+   },
+   {
+    "country": "Australia",
+    "question": "What percentage goes into my retirement fund?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Australia | PTY LTD Benefits | ",
+    "confidence": null
+   },
+   {
+    "country": "Ireland",
+    "question": "How many sick days does the law give me?",
+    "answerable": true,
+    "refused": false,
+    "found": false,
+    "wrong_country": true,
+    "top": "Netherlands | GitLab BV (Netherlands) Benefits | ",
+    "confidence": null
+   },
+   {
+    "country": "Kenya",
+    "question": "How much annual leave do I get?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Kenya | Global Expansion | ",
+    "confidence": null
+   },
+   {
+    "country": "Netherlands",
+    "question": "What's the limit for buying a bike through the scheme?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": true,
+    "top": "Ireland | GitLab Ireland Ltd | ",
+    "confidence": null
+   },
+   {
+    "country": "Canada",
+    "question": "Does the company match my retirement savings?",
+    "answerable": true,
+    "refused": false,
+    "found": false,
+    "wrong_country": true,
+    "top": "New Zealand | GitLab PTY Ltd. Benefits - New Zealand | ",
+    "confidence": null
+   },
+   {
+    "country": "South Africa",
+    "question": "What is the retirement contribution?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "South Africa | Global Expansion | ",
+    "confidence": null
+   },
+   {
+    "country": "Philippines",
+    "question": "How many paternity days do I get?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": true,
+    "top": "Denmark | Global Expansion | ",
+    "confidence": null
+   },
+   {
+    "country": "Spain",
+    "question": "When do I need a medical certificate if I'm ill?",
+    "answerable": true,
+    "refused": false,
+    "found": false,
+    "wrong_country": true,
+    "top": "United States | United States Leave of Absence Policies | ",
+    "confidence": null
+   },
+   {
+    "country": "India",
+    "question": "What about maternity leave in Hungary?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Hungary | Remote.com | ",
+    "confidence": null
+   },
+   {
+    "country": "Poland",
+    "question": "What does the training budget cover per year?",
+    "answerable": true,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Poland | Global Expansion | ",
+    "confidence": null
+   },
+   {
+    "country": "India",
+    "question": "What is the monthly limit for a coworking space?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | Global Travel and Expense Policy | ",
+    "confidence": null
+   },
+   {
+    "country": "Brazil",
+    "question": "How many public holidays do I get?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | Time Off Types | ",
+    "confidence": null
+   },
+   {
+    "country": "United Kingdom",
+    "question": "Will I be paid while on jury duty?",
+    "answerable": true,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Time Off Types | ",
+    "confidence": null
+   },
+   {
+    "country": "United Kingdom",
+    "question": "Can I get pet insurance?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "United States | GitLab Inc (US) Benefits | ",
+    "confidence": null
+   },
+   {
+    "country": "India",
+    "question": "Does the company pay for my flights home every year?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "United Arab Emirates | Global Expansion | ",
+    "confidence": null
+   },
+   {
+    "country": "Germany",
+    "question": "Can I get an advance on my salary?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "United Kingdom | GitLab LTD (UK) Benefits | ",
+    "confidence": null
+   },
+   {
+    "country": "France",
+    "question": "Is there a childcare subsidy?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "France | GitLab France S.A.S. | ",
+    "confidence": null
+   },
+   {
+    "country": "Japan",
+    "question": "What is the dress code?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Japan | GitLab GK (Japan) Benefits | ",
+    "confidence": null
+   },
+   {
+    "country": "Mexico",
+    "question": "What is the 401(k) match?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Mexico | Global Expansion | ",
+    "confidence": null
+   }
+  ]
+ },
+ "2 + section chunks": {
+  "summary": {
+   "answerable": 18,
+   "unanswerable": 6,
+   "answer_in_top3": 16,
+   "wrong_country_first": 1,
+   "asks_hr": 0,
+   "false_refusals": 0
+  },
+  "rows": [
+   {
+    "country": "India",
+    "question": "How many weeks of maternity leave can I take?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "India | GitLab India Private Limited information & benefits | ecific Leave > Statutory Leave Entitlement > Maternity Leave",
+    "confidence": null
+   },
+   {
+    "country": "Germany",
+    "question": "How many vacation days am I entitled to?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Germany | GitLab GmbH (Germany) information & benefits | Time Off Policies > Vacation Entitlement > Leave Entitlement",
+    "confidence": null
+   },
+   {
+    "country": "Japan",
+    "question": "How long is maternity leave?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Japan | GitLab GK (Japan) Benefits | amily & Life Transition Support > Maternity Leave & Benefits",
+    "confidence": null
+   },
+   {
+    "country": "Sweden",
+    "question": "What am I paid when I'm off sick?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Sweden | Remote.com | Sweden 🇸🇪 > Sweden Statutory Leave Policies",
+    "confidence": null
+   },
+   {
+    "country": "Denmark",
+    "question": "How much does the company put into my pension?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Denmark | Global Expansion | Denmark 🇩🇰 > Denmark Pension",
+    "confidence": null
+   },
+   {
+    "country": "Australia",
+    "question": "What percentage goes into my retirement fund?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Australia | PTY LTD Benefits | uperannuation (Retirement Savings) > Salary Sacrifice Option",
+    "confidence": null
+   },
+   {
+    "country": "Ireland",
+    "question": "How many sick days does the law give me?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Ireland | GitLab Ireland Ltd | Time Off Policies > Statutory Sick Leave",
+    "confidence": null
+   },
+   {
+    "country": "Kenya",
+    "question": "How much annual leave do I get?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Kenya | Global Expansion | Kenya 🇰🇪 > Kenya Leave Policies",
+    "confidence": null
+   },
+   {
+    "country": "Netherlands",
+    "question": "What's the limit for buying a bike through the scheme?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Netherlands | GitLab BV (Netherlands) Benefits | l Benefits and Programs > Bike to Work Scheme > Key Features",
+    "confidence": null
+   },
+   {
+    "country": "Canada",
+    "question": "Does the company match my retirement savings?",
+    "answerable": true,
+    "refused": false,
+    "found": false,
+    "wrong_country": true,
+    "top": "United States | GitLab Inc (US) Benefits | : Security You Can Count On > 401(k) Plan with Company Match",
+    "confidence": null
+   },
+   {
+    "country": "South Africa",
+    "question": "What is the retirement contribution?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "South Africa | Global Expansion | South Africa 🇿🇦 > South Africa Provident Fund",
+    "confidence": null
+   },
+   {
+    "country": "Philippines",
+    "question": "How many paternity days do I get?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Philippines | Global Expansion | Philippines 🇵🇭 > Philippines Leave Policies",
+    "confidence": null
+   },
+   {
+    "country": "Spain",
+    "question": "When do I need a medical certificate if I'm ill?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Spain | GitLab Iberia s.r.l. (Spain) Information and Benefits | Time Off Policies > Statutory Sick Leave > Eligibility",
+    "confidence": null
+   },
+   {
+    "country": "India",
+    "question": "What about maternity leave in Hungary?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Hungary | Remote.com | Hungary 🇭🇺 > Hungary Statutory Leave Policies",
+    "confidence": null
+   },
+   {
+    "country": "Poland",
+    "question": "What does the training budget cover per year?",
+    "answerable": true,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Poland | Global Expansion | Poland 🇵🇱 > Poland Leave Policies",
+    "confidence": null
+   },
+   {
+    "country": "India",
+    "question": "What is the monthly limit for a coworking space?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | Global Travel and Expense Policy | 4.1 NON-TRAVEL RELATED EXPENSES > Co-Working Space - Monthly",
+    "confidence": null
+   },
+   {
+    "country": "Brazil",
+    "question": "How many public holidays do I get?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | Time Off Types | Public Holiday > Frequently Asked Public Holiday Questions",
+    "confidence": null
+   },
+   {
+    "country": "United Kingdom",
+    "question": "Will I be paid while on jury duty?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | Time Off Types | tLab Legal Civic Obligations Policy > Pay while on Jury Duty",
+    "confidence": null
+   },
+   {
+    "country": "United Kingdom",
+    "question": "Can I get pet insurance?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "United States | GitLab Inc (US) Benefits | Additional Benefits & Resources > Pet Insurance",
+    "confidence": null
+   },
+   {
+    "country": "India",
+    "question": "Does the company pay for my flights home every year?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "United Arab Emirates | Global Expansion | United Arab Emirates 🇦🇪 > UAE Annual Return Flights Home",
+    "confidence": null
+   },
+   {
+    "country": "Germany",
+    "question": "Can I get an advance on my salary?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "United Kingdom | GitLab LTD (UK) Benefits | Financial Security > Pension Scheme > Salary Sacrifice",
+    "confidence": null
+   },
+   {
+    "country": "France",
+    "question": "Is there a childcare subsidy?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "France | GitLab France S.A.S. | > Additional Birth Leave (congé supplémentaire de naissance)",
+    "confidence": null
+   },
+   {
+    "country": "Japan",
+    "question": "What is the dress code?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Japan | GitLab GK (Japan) Benefits | Time Off & Leave Policies > Other Protected Leave",
+    "confidence": null
+   },
+   {
+    "country": "Mexico",
+    "question": "What is the 401(k) match?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "United States | GitLab Inc (US) Benefits | : Security You Can Count On > 401(k) Plan with Company Match",
+    "confidence": null
+   }
+  ]
+ },
+ "3 + country filter": {
+  "summary": {
+   "answerable": 18,
+   "unanswerable": 6,
+   "answer_in_top3": 15,
+   "wrong_country_first": 0,
+   "asks_hr": 0,
+   "false_refusals": 0
+  },
+  "rows": [
+   {
+    "country": "India",
+    "question": "How many weeks of maternity leave can I take?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "India | GitLab India Private Limited information & benefits | ecific Leave > Statutory Leave Entitlement > Maternity Leave",
+    "confidence": null
+   },
+   {
+    "country": "Germany",
+    "question": "How many vacation days am I entitled to?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Germany | GitLab GmbH (Germany) information & benefits | Time Off Policies > Vacation Entitlement > Leave Entitlement",
+    "confidence": null
+   },
+   {
+    "country": "Japan",
+    "question": "How long is maternity leave?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Japan | GitLab GK (Japan) Benefits | amily & Life Transition Support > Maternity Leave & Benefits",
+    "confidence": null
+   },
+   {
+    "country": "Sweden",
+    "question": "What am I paid when I'm off sick?",
+    "answerable": true,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Time Off Types | Sick Time > Overview",
+    "confidence": null
+   },
+   {
+    "country": "Denmark",
+    "question": "How much does the company put into my pension?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Denmark | Global Expansion | Denmark 🇩🇰 > Denmark Pension",
+    "confidence": null
+   },
+   {
+    "country": "Australia",
+    "question": "What percentage goes into my retirement fund?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Australia | PTY LTD Benefits | uperannuation (Retirement Savings) > Salary Sacrifice Option",
+    "confidence": null
+   },
+   {
+    "country": "Ireland",
+    "question": "How many sick days does the law give me?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Ireland | GitLab Ireland Ltd | Time Off Policies > Statutory Sick Leave",
+    "confidence": null
+   },
+   {
+    "country": "Kenya",
+    "question": "How much annual leave do I get?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | General & Entity Specific Benefits & Information | lable to All Team Members > Family Benefits > Parental Leave",
+    "confidence": null
+   },
+   {
+    "country": "Netherlands",
+    "question": "What's the limit for buying a bike through the scheme?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Netherlands | GitLab BV (Netherlands) Benefits | l Benefits and Programs > Bike to Work Scheme > Key Features",
+    "confidence": null
+   },
+   {
+    "country": "Canada",
+    "question": "Does the company match my retirement savings?",
+    "answerable": true,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Equity Compensation | Exercising Your Options",
+    "confidence": null
+   },
+   {
+    "country": "South Africa",
+    "question": "What is the retirement contribution?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "South Africa | Global Expansion | South Africa 🇿🇦 > South Africa Provident Fund",
+    "confidence": null
+   },
+   {
+    "country": "Philippines",
+    "question": "How many paternity days do I get?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Philippines | Global Expansion | Philippines 🇵🇭 > Philippines Leave Policies",
+    "confidence": null
+   },
+   {
+    "country": "Spain",
+    "question": "When do I need a medical certificate if I'm ill?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Spain | GitLab Iberia s.r.l. (Spain) Information and Benefits | Time Off Policies > Statutory Sick Leave > Eligibility",
+    "confidence": null
+   },
+   {
+    "country": "India",
+    "question": "What about maternity leave in Hungary?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Hungary | Remote.com | Hungary 🇭🇺 > Hungary Statutory Leave Policies",
+    "confidence": null
+   },
+   {
+    "country": "Poland",
+    "question": "What does the training budget cover per year?",
+    "answerable": true,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Global Travel and Expense Policy | Approved Office Supplies List > Training/Tuition",
+    "confidence": null
+   },
+   {
+    "country": "India",
+    "question": "What is the monthly limit for a coworking space?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | Global Travel and Expense Policy | 4.1 NON-TRAVEL RELATED EXPENSES > Co-Working Space - Monthly",
+    "confidence": null
+   },
+   {
+    "country": "Brazil",
+    "question": "How many public holidays do I get?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | Time Off Types | Public Holiday > Frequently Asked Public Holiday Questions",
+    "confidence": null
+   },
+   {
+    "country": "United Kingdom",
+    "question": "Will I be paid while on jury duty?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | Time Off Types | tLab Legal Civic Obligations Policy > Pay while on Jury Duty",
+    "confidence": null
+   },
+   {
+    "country": "United Kingdom",
+    "question": "Can I get pet insurance?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | General & Entity Specific Benefits & Information | rowth > Life Insurance Coverage > Life Insurance Key Details",
+    "confidence": null
+   },
+   {
+    "country": "India",
+    "question": "Does the company pay for my flights home every year?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Global Travel and Expense Policy | URES > 4.1 TRAVEL RELATED EXPENSES > Frequent Flyer Programs",
+    "confidence": null
+   },
+   {
+    "country": "Germany",
+    "question": "Can I get an advance on my salary?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Annual Compensation Review Cycle | Annual Compensation Review > Eligibility",
+    "confidence": null
+   },
+   {
+    "country": "France",
+    "question": "Is there a childcare subsidy?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | General & Entity Specific Benefits & Information | i Caregiving Benefits > Vivvi Caregiving Benefit Key Details",
+    "confidence": null
+   },
+   {
+    "country": "Japan",
+    "question": "What is the dress code?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | People Policies | Workplace Conduct > Personal Appearance",
+    "confidence": null
+   },
+   {
+    "country": "Mexico",
+    "question": "What is the 401(k) match?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Equity Compensation | Employee Stock Purchase Plan (\"ESPP\") > What is an ESPP?",
+    "confidence": null
+   }
+  ]
+ },
+ "x keyword search (dropped)": {
+  "summary": {
+   "answerable": 18,
+   "unanswerable": 6,
+   "answer_in_top3": 13,
+   "wrong_country_first": 0,
+   "asks_hr": 0,
+   "false_refusals": 0
+  },
+  "rows": [
+   {
+    "country": "India",
+    "question": "How many weeks of maternity leave can I take?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "India | GitLab India Private Limited information & benefits | ecific Leave > Statutory Leave Entitlement > Maternity Leave",
+    "confidence": null
+   },
+   {
+    "country": "Germany",
+    "question": "How many vacation days am I entitled to?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Germany | GitLab GmbH (Germany) information & benefits | Time Off Policies > Vacation Entitlement > Leave Entitlement",
+    "confidence": null
+   },
+   {
+    "country": "Japan",
+    "question": "How long is maternity leave?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Japan | GitLab GK (Japan) Benefits | amily & Life Transition Support > Maternity Leave & Benefits",
+    "confidence": null
+   },
+   {
+    "country": "Sweden",
+    "question": "What am I paid when I'm off sick?",
+    "answerable": true,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Time Off Types | Sick Time > Pay While on Sick Leave of Absence",
+    "confidence": null
+   },
+   {
+    "country": "Denmark",
+    "question": "How much does the company put into my pension?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Denmark | Global Expansion | Denmark 🇩🇰 > Denmark Pension",
+    "confidence": null
+   },
+   {
+    "country": "Australia",
+    "question": "What percentage goes into my retirement fund?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Australia | PTY LTD Benefits | uperannuation (Retirement Savings) > Salary Sacrifice Option",
+    "confidence": null
+   },
+   {
+    "country": "Ireland",
+    "question": "How many sick days does the law give me?",
+    "answerable": true,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Leave Types | Sick Leave",
+    "confidence": null
+   },
+   {
+    "country": "Kenya",
+    "question": "How much annual leave do I get?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Kenya | Global Expansion | Kenya 🇰🇪 > Kenya Leave Policies",
+    "confidence": null
+   },
+   {
+    "country": "Netherlands",
+    "question": "What's the limit for buying a bike through the scheme?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Netherlands | GitLab BV (Netherlands) Benefits | l Benefits and Programs > Bike to Work Scheme > Key Features",
+    "confidence": null
+   },
+   {
+    "country": "Canada",
+    "question": "Does the company match my retirement savings?",
+    "answerable": true,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Canada | GitLab Canada Corp | ent > Registered Retirement Savings Plan (RRSP) > Questions?",
+    "confidence": null
+   },
+   {
+    "country": "South Africa",
+    "question": "What is the retirement contribution?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "South Africa | Global Expansion | South Africa 🇿🇦 > South Africa Provident Fund",
+    "confidence": null
+   },
+   {
+    "country": "Philippines",
+    "question": "How many paternity days do I get?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Philippines | Global Expansion | Philippines 🇵🇭 > Philippines Leave Policies",
+    "confidence": null
+   },
+   {
+    "country": "Spain",
+    "question": "When do I need a medical certificate if I'm ill?",
+    "answerable": true,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Time Off Types | Sick Time > Overview",
+    "confidence": null
+   },
+   {
+    "country": "India",
+    "question": "What about maternity leave in Hungary?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Hungary | Remote.com | Hungary 🇭🇺 > Hungary Statutory Leave Policies",
+    "confidence": null
+   },
+   {
+    "country": "Poland",
+    "question": "What does the training budget cover per year?",
+    "answerable": true,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Annual Compensation Review Cycle | Annual Compensation Review > Budget > Merit",
+    "confidence": null
+   },
+   {
+    "country": "India",
+    "question": "What is the monthly limit for a coworking space?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | Global Travel and Expense Policy | AVEL RELATED EXPENSES > Co-Working Space - Daily Office Pass",
+    "confidence": null
+   },
+   {
+    "country": "Brazil",
+    "question": "How many public holidays do I get?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | Time Off Types | Public Holiday > Frequently Asked Public Holiday Questions",
+    "confidence": null
+   },
+   {
+    "country": "United Kingdom",
+    "question": "Will I be paid while on jury duty?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | Time Off Types | tLab Legal Civic Obligations Policy > Pay while on Jury Duty",
+    "confidence": null
+   },
+   {
+    "country": "United Kingdom",
+    "question": "Can I get pet insurance?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | General & Entity Specific Benefits & Information | rowth > Life Insurance Coverage > Life Insurance Key Details",
+    "confidence": null
+   },
+   {
+    "country": "India",
+    "question": "Does the company pay for my flights home every year?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Global Travel and Expense Policy | 4. PROCEDURES > 4.1 TRAVEL RELATED EXPENSES > Airfare",
+    "confidence": null
+   },
+   {
+    "country": "Germany",
+    "question": "Can I get an advance on my salary?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Global Travel and Expense Policy |  PROCEDURES > 4.1 TRAVEL RELATED EXPENSES > Advance Purchase",
+    "confidence": null
+   },
+   {
+    "country": "France",
+    "question": "Is there a childcare subsidy?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | General & Entity Specific Benefits & Information | l Team Members > Family Benefits > Vivvi Caregiving Benefits",
+    "confidence": null
+   },
+   {
+    "country": "Japan",
+    "question": "What is the dress code?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Contracts, Background Screenings, Probation Periods & PIAA (Proprietary Information and Assignment Agreement) | ual Code of Business Conduct & Ethics Administration Process",
+    "confidence": null
+   },
+   {
+    "country": "Mexico",
+    "question": "What is the 401(k) match?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Compensation at Gitlab | Job Architecture > Job Profile vs Business Title",
+    "confidence": null
+   }
+  ]
+ },
+ "4 + re-ranker": {
+  "summary": {
+   "answerable": 18,
+   "unanswerable": 6,
+   "answer_in_top3": 18,
+   "wrong_country_first": 0,
+   "asks_hr": 0,
+   "false_refusals": 0
+  },
+  "rows": [
+   {
+    "country": "India",
+    "question": "How many weeks of maternity leave can I take?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "India | GitLab India Private Limited information & benefits | ecific Leave > Statutory Leave Entitlement > Maternity Leave",
+    "confidence": 7.17
+   },
+   {
+    "country": "Germany",
+    "question": "How many vacation days am I entitled to?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Germany | GitLab GmbH (Germany) information & benefits | Time Off Policies > Vacation Entitlement > Leave Entitlement",
+    "confidence": 5.09
+   },
+   {
+    "country": "Japan",
+    "question": "How long is maternity leave?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Japan | GitLab GK (Japan) Benefits | amily & Life Transition Support > Maternity Leave & Benefits",
+    "confidence": 3.39
+   },
+   {
+    "country": "Sweden",
+    "question": "What am I paid when I'm off sick?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | Time Off Types | Sick Time > Pay While on Sick Leave of Absence",
+    "confidence": 1.02
+   },
+   {
+    "country": "Denmark",
+    "question": "How much does the company put into my pension?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | General & Entity Specific Benefits & Information | Security & Professional Growth > Growth and Development Fund",
+    "confidence": -5.22
+   },
+   {
+    "country": "Australia",
+    "question": "What percentage goes into my retirement fund?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Australia | PTY LTD Benefits | > Superannuation (Retirement Savings) > How Your Super Works",
+    "confidence": -0.09
+   },
+   {
+    "country": "Ireland",
+    "question": "How many sick days does the law give me?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Ireland | GitLab Ireland Ltd | Time Off Policies > Statutory Sick Leave",
+    "confidence": 0.09
+   },
+   {
+    "country": "Kenya",
+    "question": "How much annual leave do I get?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Kenya | Global Expansion | Kenya 🇰🇪 > Kenya Leave Policies",
+    "confidence": -0.48
+   },
+   {
+    "country": "Netherlands",
+    "question": "What's the limit for buying a bike through the scheme?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Netherlands | GitLab BV (Netherlands) Benefits | l Benefits and Programs > Bike to Work Scheme > Key Features",
+    "confidence": 1.81
+   },
+   {
+    "country": "Canada",
+    "question": "Does the company match my retirement savings?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Canada | GitLab Canada Corp | nt > Registered Retirement Savings Plan (RRSP) > Eligibility",
+    "confidence": -0.18
+   },
+   {
+    "country": "South Africa",
+    "question": "What is the retirement contribution?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "South Africa | Global Expansion | South Africa 🇿🇦 > South Africa Provident Fund",
+    "confidence": -2.43
+   },
+   {
+    "country": "Philippines",
+    "question": "How many paternity days do I get?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Philippines | Global Expansion | Philippines 🇵🇭 > Philippines Leave Policies",
+    "confidence": -0.82
+   },
+   {
+    "country": "Spain",
+    "question": "When do I need a medical certificate if I'm ill?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Spain | GitLab Iberia s.r.l. (Spain) Information and Benefits | Time Off Policies > Statutory Sick Leave > Eligibility",
+    "confidence": -3.31
+   },
+   {
+    "country": "India",
+    "question": "What about maternity leave in Hungary?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Hungary | Remote.com | Hungary 🇭🇺 > Hungary Statutory Leave Policies",
+    "confidence": 5.42
+   },
+   {
+    "country": "Poland",
+    "question": "What does the training budget cover per year?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | General & Entity Specific Benefits & Information | Security & Professional Growth > Growth and Development Fund",
+    "confidence": -8.43
+   },
+   {
+    "country": "India",
+    "question": "What is the monthly limit for a coworking space?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | Global Travel and Expense Policy | 4.1 NON-TRAVEL RELATED EXPENSES > Co-Working Space - Monthly",
+    "confidence": 6.14
+   },
+   {
+    "country": "Brazil",
+    "question": "How many public holidays do I get?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | Time Off Types | Public Holiday > Overview",
+    "confidence": 4.16
+   },
+   {
+    "country": "United Kingdom",
+    "question": "Will I be paid while on jury duty?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | Time Off Types | tLab Legal Civic Obligations Policy > Pay while on Jury Duty",
+    "confidence": 7.99
+   },
+   {
+    "country": "United Kingdom",
+    "question": "Can I get pet insurance?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "United Kingdom | GitLab LTD (UK) Benefits | Health & Wellbeing > AXA PPP Medical Insurance",
+    "confidence": -10.33
+   },
+   {
+    "country": "India",
+    "question": "Does the company pay for my flights home every year?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Global Travel and Expense Policy | 4. PROCEDURES > 4.1 NON-TRAVEL RELATED EXPENSES > Equipment",
+    "confidence": -7.29
+   },
+   {
+    "country": "Germany",
+    "question": "Can I get an advance on my salary?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Relocation | ange > Long-Term Relocation > Considerations and Eligibility",
+    "confidence": -9.63
+   },
+   {
+    "country": "France",
+    "question": "Is there a childcare subsidy?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | General & Entity Specific Benefits & Information | l Team Members > Family Benefits > Vivvi Caregiving Benefits",
+    "confidence": -9.31
+   },
+   {
+    "country": "Japan",
+    "question": "What is the dress code?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | People Policies | Workplace Conduct > Personal Appearance",
+    "confidence": -8.04
+   },
+   {
+    "country": "Mexico",
+    "question": "What is the 401(k) match?",
+    "answerable": false,
+    "refused": false,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Equity Compensation | Employee Stock Purchase Plan (\"ESPP\") > What is an ESPP?",
+    "confidence": -9.37
+   }
+  ]
+ },
+ "5 + ask-HR gate": {
+  "summary": {
+   "answerable": 18,
+   "unanswerable": 6,
+   "answer_in_top3": 17,
+   "wrong_country_first": 0,
+   "asks_hr": 6,
+   "false_refusals": 1
+  },
+  "rows": [
+   {
+    "country": "India",
+    "question": "How many weeks of maternity leave can I take?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "India | GitLab India Private Limited information & benefits | ecific Leave > Statutory Leave Entitlement > Maternity Leave",
+    "confidence": 7.17
+   },
+   {
+    "country": "Germany",
+    "question": "How many vacation days am I entitled to?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Germany | GitLab GmbH (Germany) information & benefits | Time Off Policies > Vacation Entitlement > Leave Entitlement",
+    "confidence": 5.09
+   },
+   {
+    "country": "Japan",
+    "question": "How long is maternity leave?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Japan | GitLab GK (Japan) Benefits | amily & Life Transition Support > Maternity Leave & Benefits",
+    "confidence": 3.39
+   },
+   {
+    "country": "Sweden",
+    "question": "What am I paid when I'm off sick?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | Time Off Types | Sick Time > Pay While on Sick Leave of Absence",
+    "confidence": 1.02
+   },
+   {
+    "country": "Denmark",
+    "question": "How much does the company put into my pension?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | General & Entity Specific Benefits & Information | Security & Professional Growth > Growth and Development Fund",
+    "confidence": -5.22
+   },
+   {
+    "country": "Australia",
+    "question": "What percentage goes into my retirement fund?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Australia | PTY LTD Benefits | > Superannuation (Retirement Savings) > How Your Super Works",
+    "confidence": -0.09
+   },
+   {
+    "country": "Ireland",
+    "question": "How many sick days does the law give me?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Ireland | GitLab Ireland Ltd | Time Off Policies > Statutory Sick Leave",
+    "confidence": 0.09
+   },
+   {
+    "country": "Kenya",
+    "question": "How much annual leave do I get?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Kenya | Global Expansion | Kenya 🇰🇪 > Kenya Leave Policies",
+    "confidence": -0.48
+   },
+   {
+    "country": "Netherlands",
+    "question": "What's the limit for buying a bike through the scheme?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Netherlands | GitLab BV (Netherlands) Benefits | l Benefits and Programs > Bike to Work Scheme > Key Features",
+    "confidence": 1.81
+   },
+   {
+    "country": "Canada",
+    "question": "Does the company match my retirement savings?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Canada | GitLab Canada Corp | nt > Registered Retirement Savings Plan (RRSP) > Eligibility",
+    "confidence": -0.18
+   },
+   {
+    "country": "South Africa",
+    "question": "What is the retirement contribution?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "South Africa | Global Expansion | South Africa 🇿🇦 > South Africa Provident Fund",
+    "confidence": -2.43
+   },
+   {
+    "country": "Philippines",
+    "question": "How many paternity days do I get?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Philippines | Global Expansion | Philippines 🇵🇭 > Philippines Leave Policies",
+    "confidence": -0.82
+   },
+   {
+    "country": "Spain",
+    "question": "When do I need a medical certificate if I'm ill?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Spain | GitLab Iberia s.r.l. (Spain) Information and Benefits | Time Off Policies > Statutory Sick Leave > Eligibility",
+    "confidence": -3.31
+   },
+   {
+    "country": "India",
+    "question": "What about maternity leave in Hungary?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Hungary | Remote.com | Hungary 🇭🇺 > Hungary Statutory Leave Policies",
+    "confidence": 5.42
+   },
+   {
+    "country": "Poland",
+    "question": "What does the training budget cover per year?",
+    "answerable": true,
+    "refused": true,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | General & Entity Specific Benefits & Information | Security & Professional Growth > Growth and Development Fund",
+    "confidence": -8.43
+   },
+   {
+    "country": "India",
+    "question": "What is the monthly limit for a coworking space?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | Global Travel and Expense Policy | 4.1 NON-TRAVEL RELATED EXPENSES > Co-Working Space - Monthly",
+    "confidence": 6.14
+   },
+   {
+    "country": "Brazil",
+    "question": "How many public holidays do I get?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | Time Off Types | Public Holiday > Overview",
+    "confidence": 4.16
+   },
+   {
+    "country": "United Kingdom",
+    "question": "Will I be paid while on jury duty?",
+    "answerable": true,
+    "refused": false,
+    "found": true,
+    "wrong_country": false,
+    "top": "Global | Time Off Types | tLab Legal Civic Obligations Policy > Pay while on Jury Duty",
+    "confidence": 7.99
+   },
+   {
+    "country": "United Kingdom",
+    "question": "Can I get pet insurance?",
+    "answerable": false,
+    "refused": true,
+    "found": false,
+    "wrong_country": false,
+    "top": "United Kingdom | GitLab LTD (UK) Benefits | Health & Wellbeing > AXA PPP Medical Insurance",
+    "confidence": -10.33
+   },
+   {
+    "country": "India",
+    "question": "Does the company pay for my flights home every year?",
+    "answerable": false,
+    "refused": true,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Global Travel and Expense Policy | 4. PROCEDURES > 4.1 NON-TRAVEL RELATED EXPENSES > Equipment",
+    "confidence": -7.29
+   },
+   {
+    "country": "Germany",
+    "question": "Can I get an advance on my salary?",
+    "answerable": false,
+    "refused": true,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Relocation | ange > Long-Term Relocation > Considerations and Eligibility",
+    "confidence": -9.63
+   },
+   {
+    "country": "France",
+    "question": "Is there a childcare subsidy?",
+    "answerable": false,
+    "refused": true,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | General & Entity Specific Benefits & Information | l Team Members > Family Benefits > Vivvi Caregiving Benefits",
+    "confidence": -9.31
+   },
+   {
+    "country": "Japan",
+    "question": "What is the dress code?",
+    "answerable": false,
+    "refused": true,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | People Policies | Workplace Conduct > Personal Appearance",
+    "confidence": -8.04
+   },
+   {
+    "country": "Mexico",
+    "question": "What is the 401(k) match?",
+    "answerable": false,
+    "refused": true,
+    "found": false,
+    "wrong_country": false,
+    "top": "Global | Equity Compensation | Employee Stock Purchase Plan (\"ESPP\") > What is an ESPP?",
+    "confidence": -9.37
+   }
+  ]
+ }
+}
