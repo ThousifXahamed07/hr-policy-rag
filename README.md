@@ -2,7 +2,9 @@
 
 An HR policy assistant that shows how a basic RAG gets answers wrong and what fixed it. Ask a question and see both versions answer side by side.
 
-An employee in India asks how much maternity leave they can take. The basic version's top passage is Denmark's policy. The fixed version finds India's: 26 weeks.
+**[Try the live demo](https://hr-policy-rag-six.vercel.app)**
+
+An employee in India asks how much maternity leave they can take. The basic version's top passage is another country's policy. The fixed version finds India's: 26 weeks.
 
 The documents are 47 pages of [GitLab's public handbook](https://gitlab.com/gitlab-com/content-sites/handbook), unmodified. They cover about 30 countries, and some pages hold rules for several countries at once.
 
@@ -24,7 +26,9 @@ What the numbers say:
 - The filter alone cost two answers. With other countries gone, company-wide text moved up and crowded out the local rule. The re-ranker won them back.
 - Keyword search (BM25) was planned and then dropped. It lowered the score on the tuning questions (13/18, from 15/18). On the held-out set it did help the filter (19/22, from 17/22), the same as the re-ranker.
 
-Limits: this is a small test set written by one person who had read the policies. Scores measure retrieval, not the wording of the final answer. Three held-out questions still fail and are listed on the demo page.
+The table was measured on an Apple M2. The compressed models round slightly differently on other processors: the live site, on Vercel, scored 20/22, 0/22 and 6/6 for the final version, and the same as the table for the basic one.
+
+Limits: this is a small test set written by one person who had read the policies. Scores measure retrieval, not the wording of the final answer. The held-out questions it missed are listed on the demo page.
 
 ## How it works
 

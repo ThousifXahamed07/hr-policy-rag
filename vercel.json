@@ -1,6 +1,9 @@
 {
   "functions": {
-    "api/index.py": { "maxDuration": 30, "memory": 1024, "excludeFiles": "{data,evals,tests,docs,scripts,.cache,.venv}/**" }
-  },
-  "rewrites": [{ "source": "/api/(.*)", "destination": "/api/index.py" }]
+    "api/index.py": {
+      "maxDuration": 30,
+      "memory": 1024,
+      "excludeFiles": "{data,evals,tests,docs,scripts,.cache,.venv}/**"
+    }
+  }
 }

@@ -70,7 +70,7 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-si
 <div class="scroll"><table><thead><tr><th>Version</th><th>Answer in top 3</th><th>Wrong country first</th><th>Says "ask HR" when it should</th></tr></thead><tbody id="rows"></tbody></table></div>
 
 <h2>What it still gets wrong</h2>
-<p>These held-out questions still miss the best passage. They are left unfixed because tuning on them would make the score above meaningless.</p>
+<p>These held-out questions missed the best passage in the scored run. They are left unfixed because tuning on them would make the score meaningless. Results can shift by a question between processors: the live site gets the Germany one right.</p>
 <ul id="wrong"></ul>
 
 <footer>
@@ -137,7 +137,7 @@ fetch("/results.json").then(r => r.json()).then(d => {
   d.steps.forEach(s => { const tr = el("tr", s.name[0] === "5" ? "final" : s.name[0] === "x" ? "dropped" : "");
     tr.append(el("td", "", names[s.name]), el("td", "", `${s.answer_in_top3}/${s.answerable}`), el("td", "", `${s.wrong_country_first}/${s.answerable}`), el("td", "", `${s.asks_hr}/${s.unanswerable}`));
     $("rows").append(tr); });
-  d.still_wrong.forEach(w => { const li = el("li"); li.append(el("strong", "", `${w.country}: ${w.question}`), ` It ranked "${w.top.split(" | ").pop().split(" > ").pop()}" first.`); $("wrong").append(li); });
+  d.still_wrong.forEach(w => { const li = el("li"); li.append(el("strong", "", `${w.country}: ${w.question}`), ` The scored run ranked "${w.top.split(" | ").pop().split(" > ").pop()}" first.`); $("wrong").append(li); });
 });
 </script>
 </body>
